@@ -9,4 +9,9 @@ Task2：
 "八、组织信息":https://github.com/13121320/Repository/wiki/%E7%BB%84%E7%BB%87%E4%BF%A1%E6%81%AF
 "九、建议书":https://github.com/13121320/Repository/wiki/%E5%BB%BA%E8%AE%AE%E4%B9%A6
 "十、总结":https://github.com/13121320/Repository/wiki/%E6%80%BB%E7%BB%93
+Task3：
+"需求获取":https://github.com/13121320/Repository/wiki/Web%E9%9C%80%E6%B1%82%E8%8E%B7%E5%8F%96
+"需求分析":https://github.com/13121320/Repository/wiki/Web%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90
+"需求表示":https://github.com/13121320/Repository/wiki/Web%E9%9C%80%E6%B1%82%E8%A1%A8%E7%A4%BA
+"需求确定与验证":https://github.com/13121320/Repository/wiki/Web%E9%9C%80%E6%B1%82%E7%A1%AE%E5%AE%9A%E4%B8%8E%E9%AA%8C%E8%AF%81
 
