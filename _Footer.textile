@@ -14,4 +14,9 @@ Task3：
 "需求分析":https://github.com/13121320/Repository/wiki/Web%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90
 "需求表示":https://github.com/13121320/Repository/wiki/Web%E9%9C%80%E6%B1%82%E8%A1%A8%E7%A4%BA
 "需求确定与验证":https://github.com/13121320/Repository/wiki/Web%E9%9C%80%E6%B1%82%E7%A1%AE%E5%AE%9A%E4%B8%8E%E9%AA%8C%E8%AF%81
-
+Task4：
+"功能与需求建模":https://github.com/13121320/Repository/wiki/%E5%8A%9F%E8%83%BD%E4%B8%8E%E9%9C%80%E6%B1%82%E5%BB%BA%E6%A8%A1
+"内容建模":https://github.com/13121320/Repository/wiki/%E5%86%85%E5%AE%B9%E5%BB%BA%E6%A8%A1
+"超文本建模":https://github.com/13121320/Repository/wiki/%E8%B6%85%E6%96%87%E6%9C%AC%E5%BB%BA%E6%A8%A1
+"展示建模":https://github.com/13121320/Repository/wiki/%E5%B1%95%E7%A4%BA%E5%BB%BA%E6%A8%A1
+"适应性建模":https://github.com/13121320/Repository/wiki/%E9%80%82%E5%BA%94%E6%80%A7%E5%BB%BA%E6%A8%A1
