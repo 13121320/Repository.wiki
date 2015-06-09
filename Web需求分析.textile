@@ -62,4 +62,4 @@
 4.Web应用与其外部实体间的边界和接口
      PC客户端：
            操作系统：Windows Wista/7/8.Linux,MacOS
-           浏览器：IE 7/8/9，Firefox 14, Safari 5/6,Chrome
+           浏览器：IE 7/8/9，Firefox 14, Safari 5/6,Chrome.
