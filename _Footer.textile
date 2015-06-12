@@ -22,3 +22,4 @@ Task4：
 "适应性建模":https://github.com/13121320/Repository/wiki/%E9%80%82%E5%BA%94%E6%80%A7%E5%BB%BA%E6%A8%A1
 Task5：
 "架构图":https://github.com/13121320/Repository/wiki/%E6%9E%B6%E6%9E%84%E5%9B%BE
+"架构报告":https://github.com/13121320/Repository/wiki/%E6%9E%B6%E6%9E%84%E6%8A%A5%E5%91%8A
