@@ -23,3 +23,5 @@ Task4：
 Task5：
 "架构图":https://github.com/13121320/Repository/wiki/%E6%9E%B6%E6%9E%84%E5%9B%BE
 "架构报告":https://github.com/13121320/Repository/wiki/%E6%9E%B6%E6%9E%84%E6%8A%A5%E5%91%8A
+Task6:
+"应用设计":https://github.com/13121320/Repository/wiki/%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1
