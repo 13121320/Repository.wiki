@@ -25,6 +25,8 @@ Task5：
 "架构报告":https://github.com/13121320/Repository/wiki/%E6%9E%B6%E6%9E%84%E6%8A%A5%E5%91%8A
 Task6:
 "应用设计":https://github.com/13121320/Repository/wiki/%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1
+Task8：
+"安全性测试":https://github.com/13121320/Repository/wiki/安全性测试
 Task9:
 "运行和维护":https://github.com/13121320/Repository/wiki/%E5%86%85%E5%AE%B9%E7%BB%B4%E6%8A%A4”
 "SEO策略分析":https://github.com/13121320/Repository/wiki/SEO%E7%AD%96%E7%95%A5%E5%88%86%E6%9E%90
