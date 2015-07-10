@@ -1,0 +1,12 @@
+在本次性能测试中，使用的工具为WAS，但是录制测试脚本时出现了问题：
+!http://ww2.sinaimg.cn/small/cfaea798jw1ety3rk8wwwj207308ymxs.jpg!
+!http://ww1.sinaimg.cn/small/cfaea798jw1ety3rkscw0j20cb04rdg3.jpg!
+!http://ww1.sinaimg.cn/mw690/cfaea798jw1ety43zp8osj20q109fdha.jpg!
+无论在录制脚本页面进行什么操作，WAS都没有进行录制
+!http://ww4.sinaimg.cn/small/cfaea798jw1ety3rl31u9j20mp0beaa1.jpg!
+导致最后Run Script时无法运行
+!http://ww2.sinaimg.cn/small/cfaea798jw1ety3rkkqxnj209604vgls.jpg!
+虽然没有成功，不过大概理解了web测试的过程
+没有运行，这是当时准备测试的设置
+10个线程持续3分钟按照录制好的脚本访问网站
+!http://ww2.sinaimg.cn/small/cfaea798jw1ety46ru780j20b20ew75d.jpg!
