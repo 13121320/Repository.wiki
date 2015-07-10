@@ -12,7 +12,8 @@ URL后输入入.php?tn="/**/style=xss:expression(alert('xss'));得出的结果�
 SQL注入全称是SQL Injection ，当应用程序使用输入内容来构造动态sql语句以访问数据库时，会发生sql注入攻击，如查询、插入数据时。 
 测试方法： URL中写入SQL注入语句，看是否被执行，如：’or 1=1;shutdown 
 一般情况下要进行SQL注入攻击，需要对数据库类型、表名、判断逻辑、查询语句等比较清楚才能够写出有效的SQL注入语句。
-URL后输入and (select IS_MEMBER('db_owner'))=1--   //  dbo 结果如图：!http://a2.qpic.cn/psb?/V12sfxsy0vmZ1n/v2.xj2zoIBblSR4utajpQquYSl5ndNOGlOqSESt5sIU!/b/dBgPTm5yJgAA&ek=1&kp=1&pt=0&bo=kgJsAJICbAAFACM!&sce=0-12-12&rf=viewer_311!
+URL后输入and (select IS_MEMBER('db_owner'))=1--   //  dbo 结果如图：
+!http://a2.qpic.cn/psb?/V12sfxsy0vmZ1n/v2.xj2zoIBblSR4utajpQquYSl5ndNOGlOqSESt5sIU!/b/dBgPTm5yJgAA&ek=1&kp=1&pt=0&bo=kgJsAJICbAAFACM!&sce=0-12-12&rf=viewer_311!
 
 
 
