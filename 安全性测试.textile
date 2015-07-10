@@ -6,7 +6,7 @@
 攻击者可以利用此方法在被攻击者的浏览器上执行恶意代码或者URL。经此跨站式脚本攻击，攻击者能够利用像JavaScript之类的脚本来盗取用户Cookie以及存储在Cookie。测试方法：即在表单填写框中直接注入JS脚本：如在表单中输入XSS脚本，看能否运行（程序是不应该让脚本执行的） 。
 URL后输入入.php?tn="/**/style=xss:expression(alert('xss'));得出的结果图如下：
 
-!http://a1.qpic.cn/psb?/V12sfxsy0vmZ1n/kkwiSF6Aq2FYQ3rLWe9HAaNm3xiDxcPLB772v7wKWr0!/b/dBzKrW2fDwAA&ek=1&kp=1&pt=0&bo=hwMwAYcDMAEDCC0!&sce=0-12-12&rf=viewer_311!
+!http://a1.qpic.cn/psb?/V12sfxsy0vmZ1n/kkwiSF6Aq2FYQ3rLWe9HAaNm3xiDxcPLB772v7wKWr0!/c/dBz!
 
 2、SQL注入
 SQL注入全称是SQL Injection ，当应用程序使用输入内容来构造动态sql语句以访问数据库时，会发生sql注入攻击，如查询、插入数据时。 
